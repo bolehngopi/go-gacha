@@ -1,2 +1,2 @@
 # go-gacha
-Gacha Program Build with Go
+Gacha program built with Go
