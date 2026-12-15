@@ -1,15 +1,27 @@
 package main
 
-type Character struct {
+type Item struct {
 	Name   string
-	Rarity int
-	Value  int
+	Rarity string
 }
 
-var Characters = []Character{
-	{Name: "Tung Tung Tung Sahur", Rarity: 5},
-	{Name: "Tralalero Tralala", Rarity: 5},
-	{Name: "Bombardiro Crocodilo", Rarity: 4},
-	{Name: "Brr Brr Patapim", Rarity: 4},
-	{Name: "Lirili Larila", Rarity: 3},
+// GetDaftarKarakter mengembalikan seluruh pool karakter berdasarkan rarity
+func GetDaftarKarakter() map[string][]Item {
+	return map[string][]Item{
+		"SSR": {
+			{Name: "Arthur - Ksatria Naga", Rarity: "SSR"},
+			{Name: "Lyra - Penyihir Phoenix", Rarity: "SSR"},
+		},
+		"SR": {
+			{Name: "Kael - Pemanah Perak", Rarity: "SR"},
+			{Name: "Elina - Pendeta Kristal", Rarity: "SR"},
+			{Name: "Garrick - Penjaga Benteng", Rarity: "SR"},
+		},
+		"R": {
+			{Name: "Prajurit Besi", Rarity: "R"},
+			{Name: "Pemanah Pemula", Rarity: "R"},
+			{Name: "Pengembara Kayu", Rarity: "R"},
+			{Name: "Ramuan Penyembuh", Rarity: "R"},
+		},
+	}
 }
