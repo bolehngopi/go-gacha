@@ -64,5 +64,32 @@ func viewInventory() {
 }
 
 func main() {
-	fmt.Print("Hello World!")
+	var choice int
+
+	for {
+		fmt.Printf("\n=== Gacha Game (Pity: %d/%d) ===\n", pity, pityLimit)
+		fmt.Println("1. Pull 1x")
+		fmt.Println("2. Pull 10x")
+		fmt.Println("3. View Inventory")
+		fmt.Println("4. Exit")
+		fmt.Print("Choose an option (1-4): ")
+		fmt.Scanln(&choice)
+
+		if choice == 1 {
+			pullGacha()
+		} else if choice == 2 {
+			fmt.Println("\n--- 10x Pull Results ---")
+			for i := 1; i <= 10; i++ {
+				fmt.Print(i, ". ")
+				pullGacha()
+			}
+		} else if choice == 3 {
+			viewInventory()
+		} else if choice == 4 {
+			fmt.Println("Thanks for playing!")
+			break
+		} else {
+			fmt.Println("Invalid choice. Please enter a number from 1 to 4.")
+		}
+	}
 }
