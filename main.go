@@ -1,5 +1,5 @@
 package main
 
 func main() {
-	// Yessir
+	fmt.Print("Hello World!")
 }
