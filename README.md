@@ -13,10 +13,6 @@ Gacha program built with Go
    go run main.go
    ```
 
-## Flowchart
-
-WIP
-
 ## Psuedocode
 
 ```txt
@@ -27,3 +23,7 @@ algoritma
   blank
 endprogram
 ```
+
+## Flowchart
+
+<img width="1645" height="1052" alt="image" src="https://github.com/user-attachments/assets/9387a870-0067-4a76-bf21-cd9d97725727" />
