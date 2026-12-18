@@ -1,6 +1,6 @@
 # GoGacha
 
-Gacha program built with Go
+GoGacha is a simple command-line gacha game written in Go. Players use coins to pull random R, SR, and SSR characters, with a pity system guaranteeing an SSR after ten pulls. Pulled characters are stored in an inventory that can be viewed or sold for coins.
 
 ## How to Run
 
